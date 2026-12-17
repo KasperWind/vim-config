@@ -14,6 +14,12 @@ vim.api.nvim_create_user_command("CargoRun", function()
 		local mod_name = string.sub(file, 0, pos)
 		vim.cmd("enew")
 		vim.cmd("term cargo run --bin " .. mod_name)
+    elseif current == "examples" then
+		local file = vim.fs.basename(filepath)
+		pos = string.find(file, "%.") - 1
+		local mod_name = string.sub(file, 0, pos)
+		vim.cmd("enew")
+		vim.cmd("term cargo run --example " .. mod_name)
 	else
 		vim.cmd("enew")
 		vim.cmd("term cargo run")
@@ -29,3 +35,4 @@ vim.api.nvim_create_user_command("CargoTest", function()
 	vim.cmd("enew")
 	vim.cmd("term cargo test")
 end, {})
+
