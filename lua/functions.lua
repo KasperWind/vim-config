@@ -23,12 +23,12 @@ vim.keymap.set("n", "<leader>pa", m.copy_full_path, { desc = "Copy full file pat
 local augroup = vim.api.nvim_create_augroup("UserConfig", {})
 
 -- Highlight yanked text
-vim.api.nvim_create_autocmd("TextYankPost", {
-	group = augroup,
-	callback = function()
-		vim.hl.hl_op(nil)
-	end,
-})
+-- vim.api.nvim_create_autocmd("TextYankPost", {
+-- 	group = augroup,
+-- 	callback = function()
+-- 		vim.hl.hl_op(nil)
+-- 	end,
+-- })
 
 -- Return to last edit position when opening files
 vim.api.nvim_create_autocmd("BufReadPost", {

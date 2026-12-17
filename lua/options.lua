@@ -100,5 +100,6 @@ vim.filetype.add({
 		html = "html",
 		woto = "proto",
 		usercontrol = "html",
+        asm = "fasm"
 	},
 })

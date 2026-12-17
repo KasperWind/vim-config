@@ -71,6 +71,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 				vim.keymap.set("n", "<leader>bb", "<cmd>OdinBuild<CR>", opts("Odin build folder"))
 				vim.keymap.set("n", "<leader>br", "<cmd>OdinRun<CR>", opts("Odin run folder"))
 				vim.keymap.set("n", "<leader>bt", "<cmd>OdinTest<CR>", opts("Odin test folder"))
+				vim.keymap.set("n", "<leader>bT", "<cmd>OdinTestFile<CR>", opts("Odin test file"))
 				vim.keymap.set("n", "<leader>bB", "<cmd>OdinBuildFile<CR>", opts("Odin build file"))
 				vim.keymap.set("n", "<leader>bR", "<cmd>OdinRunFile<CR>", opts("Odin run file"))
 			elseif client.name == "lemminx" then
